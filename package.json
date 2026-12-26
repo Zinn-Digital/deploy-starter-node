@@ -1,0 +1,20 @@
+{
+  "name": "deploy-starter-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js app to start from on Zinn® Deploy. No packages to install.",
+  "license": "MIT",
+  "author": "Zinn Digital® Ltd (https://zinndigital.com)",
+  "homepage": "https://zinndeploy.com",
+  "repository": "github:Zinn-Digital/deploy-starter-node",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
