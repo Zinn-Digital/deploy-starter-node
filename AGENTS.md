@@ -1,5 +1,7 @@
 # Notes for AI coders
 
+How to deploy this app, read its logs and roll back: https://zinndeploy.com/agents.md
+
 - One Node.js server, `server.js`, with no packages. Add a package only when the task needs one,
   and commit the `package-lock.json` with it.
 - Listen on `process.env.PORT`. Keep `GET /healthz` answering 200.
